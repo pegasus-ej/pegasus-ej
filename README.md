@@ -8,9 +8,9 @@
 
 <div align="left">
 
-- 🎓 Empresa Júnior de Ciência da Computação — UNESPAR  
-- 🚀 Empresa formada apenas por estudantes  
-- 🌎 NejLon — FEJEPAR  
+- 🎓 Empresa Júnior de Ciência da Computação — UNESPAR
+- 🚀 Empresa formada apenas por estudantes
+- 🌎 NejLon — FEJEPAR
 
 </div>
 
@@ -65,6 +65,7 @@ Ser uma **empresa referência no ramo da tecnologia na região do Vale do Ivaí*
 Uma Empresa Júnior (EJ) é uma **empresa formada apenas por estudantes**, porém diferente de uma empresa normal que busca lucro para seus sócios, uma **EJ reinveste todo seu lucro na própria organização e na capacitação dos membros**.
 
 Toda EJ faz parte do Movimento Empresa Júnior (MEJ) organizado nacionalmente pelo Brasil Júnior, garantindo:
+
 - Governança
 - Metas e Indicadores
 - Rede nacional de impacto
@@ -73,7 +74,8 @@ Toda EJ faz parte do Movimento Empresa Júnior (MEJ) organizado nacionalmente pe
 
 <div align="center">
 
-### 💡 Você vai continuar apenas contratando mais um serviço  
+### 💡 Você vai continuar apenas contratando mais um serviço
+
 ### ou fará parte de um movimento que transforma pessoas?
 
 </div>
@@ -103,10 +105,35 @@ Conhecido como **MEJ**, é um movimento nacional formado por estudantes universi
 <tr>
 
 <td align="center">
+<img src="img/fotos_diretores/primeiro-diretor.jpg" width="110px"/><br>
+
+**Tardivo**<br>
+📅 2024-2025
+
+</td>
+
+<td align="center">
+<h2>➡️</h2>
+</td>
+
+<td align="center">
 <img src="img/fotos_diretores/diretor2026.jpg" width="110px"/><br>
 
 **[João Vitor C. Domingos](https://www.linkedin.com/in/jvdomingos/)**<br>
 📅 2026
+
+</td>
+
+<td align="center">
+<h2>➡️</h2>
+</td>
+
+<td align="center">
+<img src="./img/fotos_diretores/diretor2027.jpg" width="110px"/><br>
+
+**[Thiago Corsini Perogini](http://www.linkedin.com/in/thiago-corsini-perogini-709a26313)**  
+📅 2027
+
 </td>
 
 <!--
@@ -116,10 +143,10 @@ Conhecido como **MEJ**, é um movimento nacional formado por estudantes universi
 </td>
 
 <td align="center">
-<img src="LINK_2023" width="110px"/><br>
+<img src="LINK_2028" width="110px"/><br>
 
-**Prox...**  
-📅 2027
+**Prox...**
+📅 2028
 </td>
 
 -->
@@ -149,7 +176,7 @@ Conhecido como **MEJ**, é um movimento nacional formado por estudantes universi
 <img width="15px">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="50px" />
 
-</div> 
+</div>
 
 <br>
 
@@ -159,10 +186,10 @@ Conhecido como **MEJ**, é um movimento nacional formado por estudantes universi
 
 💜 **O que podemos construir juntos:**
 
-- 🎨 Identidade Visual  
-- 🌐 Websites  
-- 🖥️ Sistemas Web  
-- 📱 Aplicativos Mobile  
+- 🎨 Identidade Visual
+- 🌐 Websites
+- 🖥️ Sistemas Web
+- 📱 Aplicativos Mobile
 
 <br>
 
